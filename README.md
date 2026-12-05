@@ -6,9 +6,9 @@ A full hospital platform that tracks patient flow, department capacity, staff lo
 
 ## Try it
 
-**[Demo Link](https://pulse-flow-mjilr4qso-dagavedants-projects.vercel.app/command-center)**
+**[Demo Link](https://pulse-flow-ai.vercel.app/command-center)**
 
-`render.yaml` for the backend and `pulseflow-ai.vercel.app` for the frontend
+`render.yaml` for the backend and `pulse-flow-ai.vercel.app` for the frontend
 
 ## Quick start
 
